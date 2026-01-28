@@ -268,7 +268,7 @@ hexapod_set_body_rotation(&robot, &body_rot);
 
 ## 更新日志
 
-### v1.0 (2024)
+### v1.0 (2026)
 - 初始移植版本
 - 模块化重构
 - STM32适配
